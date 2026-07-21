@@ -2,6 +2,7 @@
 
 > **MSc Individual Project** | University of Leicester | CO7201  
 > **Student:** Jehquisa Buchanan (jb1036@student.le.ac.uk - no longer active)
+> 
 > **Supervisors:** Dr. Yi Hong, Dr. Zedong Zheng
 
 ### Project description: 
