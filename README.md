@@ -1,6 +1,7 @@
 # TakeOff: All-in-One Trip Planning Application
 
-> **MSc Individual Project** | University of Leicester | CO7201  
+> **MSc Individual Project** | University of Leicester | CO7201
+> 
 > **Student:** Jehquisa Buchanan (jb1036@student.le.ac.uk - no longer active)
 > 
 > **Supervisors:** Dr. Yi Hong, Dr. Zedong Zheng
@@ -226,6 +227,7 @@ rm -rf node_modules && npm install
 ## Support & Contact
 
 **Project Author:** Jehquisa Buchanan  
-**Email:** jehquisab@outlook.com
+
 **Institution:** University of Leicester  
+
 **Supervisors:** Dr. Yi Hong, Dr. Zedong Zheng
