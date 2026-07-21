@@ -1,0 +1,7 @@
+{
+  "extends": "@react-native/typescript-config",
+   "compilerOptions": {
+    "lib": ["es2020", "es2021", "es2022", "dom"],  
+    "forceConsistentCasingInFileNames":true,
+  },
+}
