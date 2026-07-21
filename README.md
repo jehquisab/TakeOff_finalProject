@@ -225,6 +225,6 @@ rm -rf node_modules && npm install
 ## Support & Contact
 
 **Project Author:** Jehquisa Buchanan  
-**Email:** jb1036@student.le.ac.uk  
+**Email:** jehquisab@outlook.com
 **Institution:** University of Leicester  
 **Supervisors:** Dr. Yi Hong, Dr. Zedong Zheng
